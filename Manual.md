@@ -1,35 +1,3 @@
----
-title: "CellCoal.manual.v1"
-output:
-  html_document:
-    fig_caption: yes
-    toc: yes
-    toc_float:
-      collapsed: no
-      smooth_scroll: yes
-  pdf_document:
-    toc: yes
-    toc_depth: '3'
-  word_document:
-    toc: yes
-    toc_depth: '3'
----
-
-<style>
-p.caption {
-  font-size: 0.9em;
-   color: gray;
-  margin-top: 2%;  
-  margin-bottom: 5%;  
-  text-align: justify;
-}
-
-.small {
-   font-size: 0.9em;
-}
-</style>
-
-
 #1. About CellCoal
 CellCoal simulates the somatic evolution of single-cells including genotypes resulting from single-cell sequencing. CellCoal generates a coalescent tree and can simulate a sample of diploid genomes from somatic cells –no recombination– from a growing population, together with another genome as outgroup. A typical example would be a sample of single-cell genotypes from a growing tumor population together with a healthy cell used as outgroup. CellCoal implements multiple mutation models for single-nucleotide variants (0/1, DNA, infinite and finite site models, point deletions, copy-neutral LOH, cancer mutational signatures) and is able to generate a .VCF file with NGS read counts and genotype likelihoods considering technical artifacts like allelic imbalance, allelic dropout, sequencing error, amplification error, plus doublet cells.
 
